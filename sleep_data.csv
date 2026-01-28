@@ -1,0 +1,4 @@
+Gender,Age,Sleep Duration,Quality of Sleep,Stress Level,Physical Activity,BMI Category,Heart Rate,Daily Steps,Sleep Disorder
+Male,27,6.1,6,6,42,Overweight,77,4200,None
+Female,35,5.9,4,8,30,Obese,85,3000,Sleep Apnea
+...
